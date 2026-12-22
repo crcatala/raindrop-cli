@@ -71,7 +71,7 @@
     "node": ">=22.0.0"
   },
   "dependencies": {
-    "@lasuillard/raindrop-client": "^0.9.0",
+    "@lasuillard/raindrop-client": "^0.11.0",
     "axios": "^1.18.1",
     "cli-table3": "^0.6.5",
     "commander": "^15.0.0",

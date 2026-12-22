@@ -5,7 +5,7 @@
     "": {
       "name": "raindrop-cli",
       "dependencies": {
-        "@lasuillard/raindrop-client": "^0.9.0",
+        "@lasuillard/raindrop-client": "^0.11.0",
         "axios": "^1.18.1",
         "cli-table3": "^0.6.5",
         "commander": "^15.0.0",
@@ -70,7 +70,7 @@
 
     "@inquirer/type": ["@inquirer/type@4.3.1", "", { "peerDependencies": { "@types/node": ">=18" }, "optionalPeers": ["@types/node"] }, "sha512-WzfM7UPG5F8fhKPey5pTkAZQrGcGjOHbm6YLotuDdiuAkXEHiHSZh59yNeZs4RyrMHcZEZrl+GOcuLzzfLKJqg=="],
 
-    "@lasuillard/raindrop-client": ["@lasuillard/raindrop-client@0.9.4", "", { "peerDependencies": { "axios": "1.*" } }, "sha512-4r7i+uIHP1+ETFZXdOkzop8S9KAy9rhoyxOcJUavNwRCbv8VMbQ20RwfY7phHbzomPCZBQhTYl0VVg79sb3TVA=="],
+    "@lasuillard/raindrop-client": ["@lasuillard/raindrop-client@0.11.0", "", { "peerDependencies": { "axios": "1.*" } }, "sha512-nJ6OH0nGRHJ5oaP5x/wSE678j+8g/SAn5Rv+wfin9dq4Pqj7ndKc4AVMTVqYfjx92s0uI/NzONwP4KbcgJ/fVg=="],
 
     "@mswjs/interceptors": ["@mswjs/interceptors@0.41.9", "", { "dependencies": { "@open-draft/deferred-promise": "^2.2.0", "@open-draft/logger": "^0.3.0", "@open-draft/until": "^2.0.0", "is-node-process": "^1.2.0", "outvariant": "^1.4.3", "strict-event-emitter": "^0.5.1" } }, "sha512-VVPPgHyQ6ShqnrmDWuxjmUIsO9gWyOZFmuOfLd9LfBGQJwZfy0gvv9pbHSJuoFNIYC7ZDX9aoFwowjcdSC4E8w=="],
 
